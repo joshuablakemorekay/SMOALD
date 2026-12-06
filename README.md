@@ -168,3 +168,7 @@ An accessibility check found four failures on the enquiry form. The worst: press
 - Add a CV PDF + LinkedIn link to the portfolio page
 - Consider folding the standalone portfolio repo fully into this hub
 - A Flask/Jinja edition of the Classic &amp; Modern theme
+
+## Copyright
+
+© 2026 Joshua Kay, trading as SMOALD. All rights reserved. The code is public to read, not to reuse. See [`LICENSE`](./LICENSE) for what is and isn't allowed.
